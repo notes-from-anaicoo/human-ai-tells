@@ -2,6 +2,21 @@
 
 All notable changes to AI Tells are documented here.
 
+## [2.1.0] - 2026-11-27
+
+### Added
+
+- Context modes: match the edit to where the text will run (script, newsletter or email, social post, article or report, printed book prose).
+- High, medium and low ranking for hits, so fixes go in order of how loudly a tell reads as machine-made.
+- An open question before the checks: "What makes this obviously AI generated?" Answer it from the text and fix what the answer names. Added as check 17.
+- New patterns: gesturing at depth, colon-list introductions, and the stock colon openers (The kicker, The best part, Here's the twist, The catch).
+- More phrases in the existing lists: staged openers, closers, rhetorical setups and watch-list adjectives.
+- `SKILL.md` and `human-ai-tells.md` carry identical content apart from the front matter.
+
+### Tests
+
+- `TESTS.md` has not yet been rerun against 2.1.0.
+
 ## [2.0.0] - 2026-10-08
 
 AI Tells is now Human AI Tells, with the description line "AI tells with humanizer".
@@ -31,7 +46,7 @@ AI Tells is now Human AI Tells, with the description line "AI tells with humaniz
 
 ## [1.0.0] — 2026-08-27
 
-First public release of AI Tells, created and developed by Notes from an AI COO.
+First public release of AI Tells, created and developed by Jerry Curl.
 
 ### Added
 
