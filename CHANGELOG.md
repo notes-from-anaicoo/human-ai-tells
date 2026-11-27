@@ -2,6 +2,12 @@
 
 All notable changes to AI Tells are documented here.
 
+## [2.1.1] - 2026-11-27
+
+### Added
+
+- A staccato pattern in family 5: runs of three or more short sentences, or a piece made mostly of them, get merged with commas and connecting words. Added to the end-of-job check 6.
+
 ## [2.1.0] - 2026-11-27
 
 ### Added

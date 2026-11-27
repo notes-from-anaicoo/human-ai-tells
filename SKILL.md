@@ -123,6 +123,8 @@ Shapes to remove: This isn't X. This is Y. · Not X. Y. / No X. Just Y. · Forge
 
 **Robotic rhythm.** Perfectly parallel sentences and paragraphs of identical length. People write lopsided. Follow a 30-word sentence with a 4-word one on purpose.
 
+**Staccato.** A run of three or more short sentences (about six words or fewer), or a piece made mostly of them. Join connected thoughts with a comma, "and", "but", "so" or "because", the way people talk. One short sentence can carry emphasis, but a rhythm of them is the tell. Fix it by merging, not by padding.
+
 **Repeated sentence openings.** Several sentences in a row starting with the same subject, because repetition was handled by a rule and not by ear. Merge them, change the subject, or begin with the action. Do not ban the repeated word itself. A writer may repeat an opening on purpose ("She came. She saw. She conquered.").
 
 **False ranges.** "From X to Y" where X and Y do not sit on a real scale. Drop the range and name the things plainly.
@@ -235,7 +237,7 @@ Answer pass or fail. Any fail: fix it and run the checks again.
 3. Meta-commentary, self-narrating asides and every "worth" plus -ing variant gone (families 1, 2)?
 4. Throat-clearing, run-ups, arguing with no one, sayings that sound deep gone (2, 3)?
 5. Every negative-parallelism construction gone, including sneaky versions, split-sentence versions and reframe headings (4)?
-6. At most one triple; false ranges, synonym cycling and repeated openings fixed (5)?
+6. At most one triple; false ranges, synonym cycling, repeated openings and runs of short sentences fixed (5)?
 7. Ending lands on a concrete point or next action, with no repeating closer (6)?
 8. Copula, puffery, borrowed authority, -ing riders, guesses and chatbot residue fixed or flagged (7, 8)?
 9. Watch-list vocabulary absent unless it carries real meaning (9)?
